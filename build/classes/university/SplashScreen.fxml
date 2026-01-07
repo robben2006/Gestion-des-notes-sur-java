@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+
+<StackPane fx:id="rootPane"
+           xmlns:fx="http://javafx.com/fxml"
+           fx:controller="university.SplashScreenController"
+           style="-fx-background-color: linear-gradient(to bottom, #ffffff, #e8f0ff);"
+           prefWidth="700" prefHeight="400">
+
+    <VBox spacing="20" alignment="CENTER">
+        <ImageView fx:id="logoImage" fitWidth="100" fitHeight="100"
+                   pickOnBounds="true" preserveRatio="true"
+                   image="@logo.png"/> <!-- Mets ici ton logo -->
+
+        <Label fx:id="appTitle"
+               text="University Manager"
+               style="-fx-font-size: 28px; -fx-font-weight: bold; -fx-text-fill: #2c3e50;" />
+
+        <Label fx:id="teaserLabel"
+               text="Chargement..."
+               style="-fx-font-size: 22px; -fx-text-fill: #34495e;" />
+    </VBox>
+</StackPane>

@@ -1,0 +1,245 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="500.0" prefWidth="700.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="university.FXMLDocumentController">
+   <children>
+      <BorderPane fx:id="Admin_form" prefHeight="500.0" prefWidth="399.0" visible="false">
+         <left>
+            <AnchorPane prefHeight="500.0" prefWidth="342.0" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="143.0" layoutY="104.0" size="60" />
+                  <Label layoutX="133.0" layoutY="120.0" text="Register Acoount">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="Admin_UserName" layoutX="111.0" layoutY="185.0" onAction="#registerAdmin" promptText="User Name" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="73.0" layoutY="203.0" size="20" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="73.0" layoutY="242.0" size="20" />
+                  <Button fx:id="Admin_signupbtn" layoutX="124.0" layoutY="350.0" mnemonicParsing="false" onAction="#registerAdmin" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: GREEN;" text="SIGNUP" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Button>
+                  <PasswordField fx:id="Admin_Password" layoutX="111.0" layoutY="222.0" onAction="#registerAdmin" promptText="Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <Label layoutX="67.0" layoutY="452.0" text="Already have an account?" />
+                  <Hyperlink fx:id="Admin_signin" layoutX="202.0" layoutY="449.0" onAction="#signInForm" text="Sign In Here" />
+                  <Label layoutX="79.0" layoutY="133.0" text="Admin" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="70.0" layoutY="280.0" size="20" />
+                  <PasswordField fx:id="Admin_CPassword" layoutX="108.0" layoutY="260.0" onAction="#registerAdmin" promptText="Confirm Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+               </children>
+            </AnchorPane>
+         </left>
+         <right>
+            <AnchorPane prefHeight="500.0" prefWidth="359.0" style="-fx-background-color: GREEN;" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="WHITE" glyphName="GRADUATION_CAP" layoutX="171.0" layoutY="175.0" size="100">
+                     <effect>
+                        <Glow />
+                     </effect>
+                  </FontAwesomeIcon>
+                  <Text fill="WHITE" layoutX="96.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TIENOVA" textAlignment="JUSTIFY" underline="true">
+                     <font>
+                        <Font name="Bodoni MT Bold Italic" size="40.0" />
+                     </font>
+                  </Text>
+                  <VBox layoutX="116.0" layoutY="75.0" prefHeight="109.0" prefWidth="75.0" style="-fx-background-color: transparent;">
+                     <children>
+                        <Label style="-fx-background-color: transparent;" text="T" textAlignment="RIGHT" textFill="#ffffffd6" textOverrun="CENTER_WORD_ELLIPSIS">
+                           <font>
+                              <Font name="Brush Script MT Italic" size="90.0" />
+                           </font>
+                           <effect>
+                              <Glow level="1.0" />
+                           </effect>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </right>
+      </BorderPane>
+      <BorderPane fx:id="Teacher_form" layoutX="10.0" layoutY="10.0" prefHeight="500.0" prefWidth="399.0" visible="false">
+         <left>
+            <AnchorPane prefHeight="500.0" prefWidth="343.0" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="134.0" layoutY="79.0" size="60" />
+                  <Label layoutX="124.0" layoutY="95.0" text="Register Acoount">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="teacher_UserName" layoutX="111.0" layoutY="185.0" onAction="#registerTeacher" promptText="User Name" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="73.0" layoutY="203.0" size="20" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="73.0" layoutY="242.0" size="20" />
+                  <Button fx:id="teacher_signupbtn" layoutX="124.0" layoutY="350.0" mnemonicParsing="false" onAction="#registerTeacher" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: GREEN;" text="SIGNUP">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Button>
+                  <PasswordField fx:id="teacher_password" layoutX="111.0" layoutY="222.0" onAction="#registerTeacher" promptText="Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <Label layoutX="67.0" layoutY="452.0" text="Already have an account?" />
+                  <Hyperlink fx:id="teacher_signin" layoutX="202.0" layoutY="449.0" onAction="#signInForm" text="Sign In Here" />
+                  <Label layoutX="70.0" layoutY="108.0" text="Teacher" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="70.0" layoutY="280.0" size="20" />
+                  <PasswordField fx:id="teacher_Cpassword" layoutX="108.0" layoutY="260.0" onAction="#registerTeacher" promptText="Confirm Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <TextField fx:id="teacher_Email" layoutX="108.0" layoutY="148.0" onAction="#registerTeacher" promptText="identifiant" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="ENVELOPE" layoutX="70.0" layoutY="166.0" size="20" />
+               </children>
+            </AnchorPane>
+         </left>
+         <right>
+            <AnchorPane prefHeight="500.0" prefWidth="357.0" style="-fx-background-color: GREEN;" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="WHITE" glyphName="GRADUATION_CAP" layoutX="171.0" layoutY="175.0" size="100">
+                     <effect>
+                        <Glow />
+                     </effect>
+                  </FontAwesomeIcon>
+                  <Text fill="WHITE" layoutX="96.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TIENOVA" textAlignment="JUSTIFY" underline="true">
+                     <font>
+                        <Font name="Bodoni MT Bold Italic" size="40.0" />
+                     </font>
+                  </Text>
+                  <VBox layoutX="116.0" layoutY="75.0" prefHeight="109.0" prefWidth="75.0" style="-fx-background-color: transparent;">
+                     <children>
+                        <Label style="-fx-background-color: transparent;" text="T" textAlignment="RIGHT" textFill="#ffffffd6" textOverrun="CENTER_WORD_ELLIPSIS">
+                           <font>
+                              <Font name="Brush Script MT Italic" size="90.0" />
+                           </font>
+                           <effect>
+                              <Glow level="1.0" />
+                           </effect>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </right>
+      </BorderPane>
+      <BorderPane fx:id="STudent_form" layoutX="10.0" layoutY="10.0" prefHeight="500.0" prefWidth="399.0" visible="false">
+         <left>
+            <AnchorPane prefHeight="500.0" prefWidth="328.0" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="134.0" layoutY="79.0" size="60" />
+                  <Label layoutX="124.0" layoutY="95.0" text="Register Acoount">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="Student_Email" layoutX="111.0" layoutY="185.0" onAction="#registerStudent" promptText="Adresse email" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="73.0" layoutY="203.0" size="20" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="73.0" layoutY="242.0" size="20" />
+                  <Button fx:id="Student_signupbtn" layoutX="124.0" layoutY="350.0" mnemonicParsing="false" onAction="#registerStudent" prefHeight="25.0" prefWidth="79.0" style="-fx-background-color: GREEN;" text="SIGNUP" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Button>
+                  <PasswordField fx:id="Student_password" layoutX="111.0" layoutY="222.0" onAction="#registerStudent" promptText="Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <Label layoutX="67.0" layoutY="452.0" text="Already have an account?" />
+                  <Hyperlink fx:id="Student_signin" layoutX="202.0" layoutY="449.0" onAction="#signInForm" text="Sign In Here" />
+                  <Label layoutX="70.0" layoutY="108.0" text="Student" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="70.0" layoutY="280.0" size="20" />
+                  <PasswordField fx:id="Student_Cpassword" layoutX="108.0" layoutY="260.0" onAction="#registerStudent" promptText="Confirm Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <TextField fx:id="Student_Matricule" layoutX="108.0" layoutY="148.0" onAction="#registerStudent" promptText="Matricule" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="LOCK" layoutX="70.0" layoutY="166.0" size="20" />
+               </children>
+            </AnchorPane>
+         </left>
+         <right>
+            <AnchorPane prefHeight="500.0" prefWidth="356.0" style="-fx-background-color: GREEN;" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="WHITE" glyphName="GRADUATION_CAP" layoutX="171.0" layoutY="175.0" size="100" text="">
+                     <effect>
+                        <Glow />
+                     </effect>
+                  </FontAwesomeIcon>
+                  <Text fill="WHITE" layoutX="96.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TIENOVA" textAlignment="JUSTIFY" underline="true">
+                     <font>
+                        <Font name="Bodoni MT Bold Italic" size="40.0" />
+                     </font>
+                  </Text>
+                  <VBox layoutX="116.0" layoutY="75.0" prefHeight="109.0" prefWidth="75.0" style="-fx-background-color: transparent;">
+                     <children>
+                        <Label style="-fx-background-color: transparent;" text="T" textAlignment="RIGHT" textFill="#ffffffd6" textOverrun="CENTER_WORD_ELLIPSIS">
+                           <font>
+                              <Font name="Brush Script MT Italic" size="90.0" />
+                           </font>
+                           <effect>
+                              <Glow level="1.0" />
+                           </effect>
+                        </Label>
+                     </children>
+                  </VBox>
+               </children>
+            </AnchorPane>
+         </right>
+      </BorderPane>
+      <BorderPane fx:id="login_form" prefHeight="200.0" prefWidth="200.0">
+         <right>
+            <AnchorPane prefHeight="500.0" prefWidth="345.0" stylesheets="@Mainform.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="GREEN" glyphName="USERS" layoutX="143.0" layoutY="104.0" size="60" />
+                  <Label layoutX="133.0" layoutY="120.0" text="Welcome Back !">
+                     <font>
+                        <Font size="15.0" />
+                     </font>
+                  </Label>
+                  <TextField fx:id="login_UserName" layoutX="98.0" layoutY="185.0" onAction="#loginAccount" prefHeight="27.0" prefWidth="233.0" promptText="User Name or Address Email or Matricule" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="USER" layoutX="73.0" layoutY="203.0" size="20" />
+                  <FontAwesomeIcon fill="GREEN" glyphName="KEY" layoutX="73.0" layoutY="242.0" size="20" />
+                  <Button fx:id="login_btn" layoutX="123.0" layoutY="326.0" mnemonicParsing="false" onAction="#loginAccount" prefHeight="27.0" prefWidth="91.0" style="-fx-background-color: GREEN;" text="Login" textFill="WHITE">
+                     <font>
+                        <Font name="System Bold" size="13.0" />
+                     </font>
+                  </Button>
+                  <PasswordField fx:id="login_Password" layoutX="99.0" layoutY="222.0" onAction="#loginAccount" prefHeight="27.0" prefWidth="231.0" promptText="Password" style="-fx-background-color: transparent; -fx-border-color: green; -fx-border-width: 0px 0px 2px 0px;" />
+                  <Label layoutX="47.0" layoutY="452.0" text="Don't have an account ?" />
+                  <ComboBox fx:id="login_role" layoutX="194.0" layoutY="448.0" onAction="#switchForm" prefHeight="25.0" prefWidth="132.0" promptText="Choose role" styleClass="nav-btn" stylesheets="@Mainform.css" />
+                  <FontAwesomeIcon fill="WHITE" glyphName="SIGN_IN" layoutX="127.0" layoutY="344.0" />
+               </children>
+            </AnchorPane>
+         </right>
+         <left>
+            <AnchorPane prefHeight="500.0" prefWidth="371.0" style="-fx-background-color: GREEN;" stylesheets="@LoginForm.css" BorderPane.alignment="CENTER">
+               <children>
+                  <FontAwesomeIcon fill="WHITE" glyphName="GRADUATION_CAP" layoutX="171.0" layoutY="175.0" size="100">
+                     <effect>
+                        <Glow />
+                     </effect></FontAwesomeIcon>
+                  <Text fill="WHITE" layoutX="96.0" layoutY="234.0" strokeType="OUTSIDE" strokeWidth="0.0" text="TIENOVA" textAlignment="JUSTIFY" underline="true">
+                     <font>
+                        <Font name="Bodoni MT Bold Italic" size="40.0" />
+                     </font>
+                  </Text>
+                  <VBox layoutX="116.0" layoutY="75.0" prefHeight="109.0" prefWidth="75.0" style="-fx-background-color: transparent;">
+                     <children>
+                        <Label style="-fx-background-color: transparent;" text="T" textAlignment="RIGHT" textFill="#ffffffd6" textOverrun="CENTER_WORD_ELLIPSIS">
+                           <font>
+                              <Font name="Brush Script MT Italic" size="90.0" />
+                           </font>
+                           <effect>
+                              <Glow level="1.0" />
+                           </effect>
+                        </Label>
+                     </children></VBox>
+               </children>
+            </AnchorPane>
+         </left>
+      </BorderPane>
+   </children>
+</StackPane>

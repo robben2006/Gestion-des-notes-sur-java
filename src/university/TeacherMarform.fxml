@@ -1,0 +1,466 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import java.lang.String?>
+<?import javafx.scene.chart.CategoryAxis?>
+<?import javafx.scene.chart.LineChart?>
+<?import javafx.scene.chart.NumberAxis?>
+<?import javafx.scene.chart.PieChart?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.ScrollPane?>
+<?import javafx.scene.control.TableColumn?>
+<?import javafx.scene.control.TableView?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Glow?>
+<?import javafx.scene.effect.Light.Distant?>
+<?import javafx.scene.effect.Lighting?>
+<?import javafx.scene.effect.Shadow?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.BorderPane?>
+<?import javafx.scene.layout.StackPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.shape.Line?>
+<?import javafx.scene.text.Font?>
+<?import javafx.scene.text.Text?>
+
+<StackPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="614.0" prefWidth="1222.0" xmlns="http://javafx.com/javafx/23.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="university.TeacherMarformController">
+   <children>
+      <AnchorPane prefHeight="200.0" prefWidth="200.0">
+         <children>
+            <BorderPane layoutX="25.0" layoutY="171.0" prefHeight="614.0" prefWidth="1222.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+               <left>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane layoutX="10.0" prefHeight="661.0" prefWidth="213.0" styleClass="main-bg" stylesheets="@Mainform.css">
+                           <children>
+                              <AnchorPane layoutX="46.0" layoutY="51.0" prefHeight="91.0" prefWidth="120.0" stylesheets="@Mainform.css">
+                                 <styleClass>
+                                    <String fx:value="white-bg" />
+                                    <String fx:value="radius" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                                 <children>
+                                    <ImageView fx:id="imageTeacher" fitHeight="95.0" fitWidth="119.0" layoutX="1.0" layoutY="-2.0" pickOnBounds="true" preserveRatio="true" />
+                                 </children>
+                              </AnchorPane>
+                              <Line endX="93.33332824707031" layoutX="114.0" layoutY="224.0" startX="-91.16666412353516" stroke="WHITE" />
+                              <Button layoutX="21.0" layoutY="246.0" mnemonicParsing="false" onAction="#openDashboardForm" prefHeight="44.0" prefWidth="188.0" styleClass="btn" stylesheets="@Mainform.css" text="DASHBOARD" textFill="WHITE" />
+                              <Button layoutX="21.0" layoutY="299.0" mnemonicParsing="false" onAction="#openCourseForm" prefHeight="44.0" prefWidth="187.0" styleClass="btn" stylesheets="@Mainform.css" text="Available Courses" textFill="WHITE" />
+                              <Button layoutX="21.0" layoutY="349.0" mnemonicParsing="false" onAction="#openNotesForm" prefHeight="44.0" prefWidth="185.0" styleClass="btn" stylesheets="@Mainform.css" text="Grades of Students" textFill="WHITE" />
+                              <Button layoutX="21.0" layoutY="402.0" mnemonicParsing="false" onAction="#openSettingForm" prefHeight="44.0" prefWidth="187.0" styleClass="btn" stylesheets="@Mainform.css" text="SETTING" textFill="WHITE" />
+                              <FontAwesomeIcon fill="WHITE" glyphName="DASHBOARD" layoutX="29.0" layoutY="277.0" size="2em" text="" wrappingWidth="25.333343505859375" />
+                              <FontAwesomeIcon fill="WHITE" glyphName="BOOK" layoutX="29.0" layoutY="325.0" size="2em" text="" wrappingWidth="25.333343505859375" />
+                              <FontAwesomeIcon fill="WHITE" glyphName="PENCIL" layoutX="29.0" layoutY="381.0" size="2em" text="" wrappingWidth="25.333343505859375" />
+                              <FontAwesomeIcon fill="WHITE" glyphName="COG" layoutX="30.0" layoutY="432.0" size="2em" wrappingWidth="25.333343505859375" />
+                              <Button fx:id="logoutBtn" layoutX="18.0" layoutY="506.0" mnemonicParsing="false" onAction="#logoutBtn" prefHeight="44.0" prefWidth="163.0" styleClass="btn" stylesheets="@Mainform.css" text="LOGIN_OUT" textFill="WHITE" />
+                              <FontAwesomeIcon fill="WHITE" glyphName="SIGN_OUT" layoutX="31.0" layoutY="536.0" size="2em" />
+                              <AnchorPane layoutX="30.0" layoutY="149.0" prefHeight="57.0" prefWidth="177.0" stylesheets="@Mainform.css">
+                                 <styleClass>
+                                    <String fx:value="radius" />
+                                    <String fx:value="shadow" />
+                                 </styleClass>
+                                 <children>
+                                    <Label fx:id="teacherFullNameLabel" layoutX="4.0" layoutY="33.0" prefHeight="33.0" prefWidth="171.0" stylesheets="@Mainform.css" text="Teacher name" textFill="WHITE">
+                                       <styleClass>
+                                          <String fx:value="radius" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="label" />
+                                       </styleClass>
+                                       <font>
+                                          <Font size="14.0" />
+                                       </font>
+                                    </Label>
+                                    <Text layoutX="43.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="WELCOME" wrappingWidth="92.80337524414062" />
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </left>
+               <center>
+                  <AnchorPane prefHeight="200.0" prefWidth="200.0" BorderPane.alignment="CENTER">
+                     <children>
+                        <AnchorPane fx:id="DashboardTeacher" prefHeight="200.0" prefWidth="200.0" visible="false">
+                           <children>
+                              <AnchorPane prefHeight="42.0" prefWidth="1023.0" styleClass="main-bg" stylesheets="@Mainform.css" />
+                              <ScrollPane layoutY="42.0" prefHeight="200.0" prefWidth="1023.0">
+                                 <content>
+                                    <AnchorPane minHeight="0.0" minWidth="0.0" prefHeight="232.0" prefWidth="1167.0">
+                                       <children>
+                                          <AnchorPane layoutX="18.0" layoutY="12.0" prefHeight="167.0" prefWidth="273.0" styleClass="main-bg" stylesheets="@Mainform.css">
+                                             <children>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="USERS" layoutX="14.0" layoutY="117.0" size="8em" />
+                                                <Text fill="WHITE" layoutX="87.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Number of Students :" wrappingWidth="144.13670349121094">
+                                                   <font>
+                                                      <Font size="14.0" />
+                                                   </font>
+                                                </Text>
+                                                <Label fx:id="totalStudentsLabel" layoutX="240.0" layoutY="106.0" text="0">
+                                                   <textFill>
+                                                      <LinearGradient endX="1.0" endY="1.0">
+                                                         <stops>
+                                                            <Stop>
+                                                               <color>
+                                                                  <Color />
+                                                               </color>
+                                                            </Stop>
+                                                            <Stop offset="1.0">
+                                                               <color>
+                                                                  <Color red="1.0" green="1.0" blue="1.0" />
+                                                               </color>
+                                                            </Stop>
+                                                         </stops>
+                                                      </LinearGradient>
+                                                   </textFill>
+                                                   <font>
+                                                      <Font size="34.0" />
+                                                   </font>
+                                                </Label>
+                                             </children>
+                                          </AnchorPane>
+                                          <AnchorPane layoutX="310.0" layoutY="14.0" prefHeight="167.0" prefWidth="273.0" styleClass="main-bg" stylesheets="@Mainform.css">
+                                             <children>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="MALE" layoutX="22.0" layoutY="121.0" size="8em" />
+                                                <Text fill="WHITE" layoutX="126.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Male Students :">
+                                                   <font>
+                                                      <Font size="16.0" />
+                                                   </font>
+                                                </Text>
+                                                <Label fx:id="maleStudentsLabel" layoutX="203.0" layoutY="102.0" text="0">
+                                                   <textFill>
+                                                      <LinearGradient endX="1.0" endY="1.0">
+                                                         <stops>
+                                                            <Stop>
+                                                               <color>
+                                                                  <Color />
+                                                               </color>
+                                                            </Stop>
+                                                            <Stop offset="1.0">
+                                                               <color>
+                                                                  <Color red="1.0" green="1.0" blue="1.0" />
+                                                               </color>
+                                                            </Stop>
+                                                         </stops>
+                                                      </LinearGradient>
+                                                   </textFill>
+                                                   <font>
+                                                      <Font size="34.0" />
+                                                   </font>
+                                                </Label>
+                                             </children>
+                                          </AnchorPane>
+                                          <AnchorPane layoutX="601.0" layoutY="13.0" prefHeight="167.0" prefWidth="270.0" styleClass="main-bg" stylesheets="@Mainform.css" AnchorPane.bottomAnchor="51.333333333333314" AnchorPane.leftAnchor="601.3333333333333" AnchorPane.topAnchor="13.0">
+                                             <children>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="FEMALE" layoutX="24.0" layoutY="112.0" size="8em" />
+                                                <Text fill="WHITE" layoutX="124.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Female Student :">
+                                                   <font>
+                                                      <Font size="19.0" />
+                                                   </font>
+                                                </Text>
+                                                <Label fx:id="femaleStudentsLabel" layoutX="206.0" layoutY="100.0" text="0">
+                                                   <textFill>
+                                                      <LinearGradient endX="1.0" endY="1.0">
+                                                         <stops>
+                                                            <Stop>
+                                                               <color>
+                                                                  <Color />
+                                                               </color>
+                                                            </Stop>
+                                                            <Stop offset="1.0">
+                                                               <color>
+                                                                  <Color red="1.0" green="1.0" blue="1.0" />
+                                                               </color>
+                                                            </Stop>
+                                                         </stops>
+                                                      </LinearGradient>
+                                                   </textFill>
+                                                   <font>
+                                                      <Font size="34.0" />
+                                                   </font>
+                                                </Label>
+                                             </children>
+                                          </AnchorPane>
+                                          <AnchorPane layoutX="896.0" layoutY="8.0" prefHeight="167.0" prefWidth="7.0" styleClass="main-bg" stylesheets="@Mainform.css">
+                                             <children>
+                                                <FontAwesomeIcon fill="WHITE" glyphName="BOOK" layoutX="24.0" layoutY="112.0" size="8em" />
+                                                <Text fill="WHITE" layoutX="124.0" layoutY="27.0" strokeType="OUTSIDE" strokeWidth="0.0" text="Toatal Course :">
+                                                   <font>
+                                                      <Font size="19.0" />
+                                                   </font>
+                                                </Text>
+                                                <Label fx:id="totalCoursesLabel" layoutX="198.0" layoutY="126.0" prefHeight="32.0" prefWidth="28.0" text="0" textFill="WHITE">
+                                                   <font>
+                                                      <Font size="22.0" />
+                                                   </font>
+                                                </Label>
+                                             </children>
+                                          </AnchorPane>
+                                       </children>
+                                    </AnchorPane>
+                                 </content>
+                              </ScrollPane>
+                              <AnchorPane layoutY="262.0" prefHeight="353.0" prefWidth="1025.0">
+                                 <children>
+                                    <BorderPane layoutX="349.0" layoutY="77.0" prefHeight="353.3333333333333" prefWidth="1025.3333333333333" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                       <left>
+                                          <AnchorPane prefHeight="353.0" prefWidth="447.0" BorderPane.alignment="CENTER">
+                                             <children>
+                                                <LineChart fx:id="lineChartStudentLevels" layoutX="12.0" layoutY="7.0" prefHeight="339.0" prefWidth="454.0">
+                                                  <xAxis>
+                                                    <CategoryAxis side="BOTTOM" />
+                                                  </xAxis>
+                                                  <yAxis>
+                                                    <NumberAxis side="LEFT" />
+                                                  </yAxis>
+                                                </LineChart>
+                                             </children>
+                                          </AnchorPane>
+                                       </left>
+                                       <right>
+                                          <AnchorPane prefHeight="353.0" prefWidth="537.0" BorderPane.alignment="CENTER">
+                                             <children>
+                                                <PieChart fx:id="genderPieChart" layoutX="37.0" layoutY="32.0" prefHeight="271.0" prefWidth="400.0" />
+                                             </children>
+                                          </AnchorPane>
+                                       </right>
+                                    </BorderPane>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="CourseTeacher" layoutX="10.0" layoutY="10.0" prefHeight="614.0" prefWidth="1015.0" visible="false">
+                           <children>
+                              <AnchorPane layoutX="-19.0" layoutY="-7.0" prefHeight="42.0" prefWidth="1034.0" styleClass="main-bg" stylesheets="@Mainform.css" />
+                              <AnchorPane prefHeight="450" prefWidth="730.0">
+                                 <children>
+                                    <TableView fx:id="tableTeacherCourse" layoutY="116.0" onSort="#loadTeacherCourseDetails" prefHeight="368.0" prefWidth="701.0" stylesheets="@Mainform.css">
+                                       <columns>
+                                          <TableColumn fx:id="colCourse" prefWidth="149.3333339691162" text="Nom du cours" />
+                                          <TableColumn fx:id="colModule" prefWidth="177.33338928222656" text="Module" />
+                                          <TableColumn fx:id="colSemester" prefWidth="101.33331298828125" text="Période" />
+                                          <TableColumn fx:id="colLevel" prefWidth="80.66671752929688" text="Level" />
+                                          <TableColumn fx:id="colClass" prefWidth="96.00006103515625" text="Class" />
+                                          <TableColumn fx:id="colHeure" prefWidth="92.66668701171875" text="Heure" />
+                                       </columns>
+                                    </TableView>
+                                    <Text fill="#276227" layoutX="126.0" layoutY="91.0" strokeType="OUTSIDE" strokeWidth="0.0" text="📚 My attribuated Courses" wrappingWidth="238.80345153808594">
+                                       <font>
+                                          <Font size="20.0" />
+                                       </font>
+                                    </Text>
+                                 </children>
+                              </AnchorPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="NotesTeacher" layoutX="-1.0" layoutY="20.0" prefHeight="603.0" prefWidth="1036.0" visible="false">
+                           <children>
+                              <AnchorPane layoutX="-19.0" layoutY="-14.0" prefHeight="49.0" prefWidth="1082.0" styleClass="main-bg" stylesheets="@Mainform.css" />
+                              <BorderPane layoutY="35.0" prefHeight="570.0" prefWidth="1032.0">
+                                 <left>
+                                    <AnchorPane prefHeight="573.0" prefWidth="389.0" stylesheets="@Mainform.css" BorderPane.alignment="CENTER">
+                                       <styleClass>
+                                          <String fx:value="white-bg" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="radius" />
+                                       </styleClass>
+                                       <children>
+                                          <ComboBox fx:id="comboSubject" layoutX="77.0" layoutY="23.0" onAction="#onSubjectSelected" prefHeight="25.0" prefWidth="137.0" promptText="Choose..." />
+                                          <Label layoutX="27.0" layoutY="27.0" prefHeight="17.0" prefWidth="50.0" text="Course :" />
+                                          <Button fx:id="btnSaveNote" layoutX="268.0" layoutY="23.0" mnemonicParsing="false" onAction="#saveNote" prefHeight="25.0" prefWidth="95.0" stylesheets="@Mainform.css" text="Save Notes">
+                                             <styleClass>
+                                                <String fx:value="shadow" />
+                                                <String fx:value="radius" />
+                                                <String fx:value="btn" />
+                                             </styleClass>
+                                          </Button>
+                                          <AnchorPane layoutX="2.0" layoutY="123.0" prefHeight="450.0" prefWidth="388.0" stylesheets="@Mainform.css">
+                                             <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                                <String fx:value="radius" />
+                                             </styleClass>
+                                             <children>
+                                                <ComboBox fx:id="comboStudent" layoutX="132.0" layoutY="39.0" prefHeight="25.0" prefWidth="241.0" promptText="Choose..." />
+                                                <Label layoutX="39.0" layoutY="39.0" prefHeight="25.0" prefWidth="81.0" text="Student # :">
+                                                   <font>
+                                                      <Font name="Bell MT" size="15.0" />
+                                                   </font></Label>
+                                                <TextField fx:id="txtCC1" layoutX="132.0" layoutY="90.0" prefHeight="25.0" prefWidth="72.0" stylesheets="@Mainform.css">
+                                                   <styleClass>
+                                                      <String fx:value="white-bg" />
+                                                      <String fx:value="radius" />
+                                                      <String fx:value="shadow" />
+                                                   </styleClass>
+                                                </TextField>
+                                                <Text layoutX="69.0" layoutY="107.0" strokeType="OUTSIDE" strokeWidth="0.0" text="cc1 :" wrappingWidth="34.77667236328125">
+                                                   <font>
+                                                      <Font size="16.0" />
+                                                   </font>
+                                                </Text>
+                                                <TextField fx:id="txtCC2" layoutX="132.0" layoutY="128.0" prefHeight="25.0" prefWidth="72.0" stylesheets="@Mainform.css">
+                                                   <styleClass>
+                                                      <String fx:value="white-bg" />
+                                                      <String fx:value="radius" />
+                                                      <String fx:value="shadow" />
+                                                   </styleClass>
+                                                </TextField>
+                                                <Text layoutX="69.0" layoutY="145.0" strokeType="OUTSIDE" strokeWidth="0.0" text="cc2 :" wrappingWidth="34.77667236328125">
+                                                   <font>
+                                                      <Font size="16.0" />
+                                                   </font>
+                                                </Text>
+                                                <TextField fx:id="txtSN" layoutX="132.0" layoutY="166.0" prefHeight="25.0" prefWidth="72.0" stylesheets="@Mainform.css">
+                                                   <styleClass>
+                                                      <String fx:value="white-bg" />
+                                                      <String fx:value="radius" />
+                                                      <String fx:value="shadow" />
+                                                   </styleClass>
+                                                </TextField>
+                                                <Text layoutX="69.0" layoutY="183.0" strokeType="OUTSIDE" strokeWidth="0.0" text="sn :" wrappingWidth="34.77667236328125">
+                                                   <font>
+                                                      <Font size="16.0" />
+                                                   </font>
+                                                </Text>
+                                                <Button fx:id="btnClearCC1" layoutX="85.0" layoutY="358.0" mnemonicParsing="false" onAction="#clearCC1Note" stylesheets="@Mainform.css" text="Clear">
+                                                   <styleClass>
+                                                      <String fx:value="btn" />
+                                                      <String fx:value="shadow" />
+                                                      <String fx:value="radius" />
+                                                   </styleClass>
+                                                </Button>
+                                                <Button fx:id="btnDeleteNote" layoutX="169.0" layoutY="358.0" mnemonicParsing="false" onAction="#handleDeleteNote" stylesheets="@Mainform.css" text="Delete">
+                                                   <styleClass>
+                                                      <String fx:value="btn" />
+                                                      <String fx:value="shadow" />
+                                                      <String fx:value="radius" />
+                                                   </styleClass>
+                                                </Button>
+                                             </children>
+                                          </AnchorPane>
+                                       </children>
+                                    </AnchorPane>
+                                 </left>
+                                 <right>
+                                    <AnchorPane prefHeight="570.0" prefWidth="595.0" stylesheets="@Mainform.css" BorderPane.alignment="CENTER">
+                                       <children>
+                                          <TableView fx:id="tableNotes" editable="true" layoutY="77.0" prefHeight="495.0" prefWidth="621.0" stylesheets="@Mainform.css">
+                                            <columns>
+                                              <TableColumn fx:id="colMatricule" prefWidth="118.0000330209732" text="Matricule" />
+                                              <TableColumn fx:id="colPrenom" prefWidth="125.33330535888672" text="First Name" />
+                                                <TableColumn fx:id="colNom" prefWidth="111.33338928222656" text="Last Name" />
+                                                <TableColumn fx:id="colCC1" prefWidth="86.66668701171875" text="CC1" />
+                                                <TableColumn fx:id="colCC2" prefWidth="85.33322143554688" text="CC2" />
+                                                <TableColumn fx:id="colSN1" prefWidth="96.66656494140625" text="SN" />
+                                            </columns>
+                                             <styleClass>
+                                                <String fx:value="radius" />
+                                                <String fx:value="shadow" />
+                                             </styleClass>
+                                          </TableView>
+                                          <TextField layoutX="73.0" layoutY="35.0" prefHeight="28.0" prefWidth="121.0" promptText="Search Here..." />
+                                          <Button layoutX="28.0" layoutY="31.0" mnemonicParsing="false" prefHeight="31.0" prefWidth="38.0" styleClass="btn" stylesheets="@Mainform.css" />
+                                          <FontAwesomeIcon fill="WHITE" glyphName="SEARCH" layoutX="39.0" layoutY="53.0" size="1.5em" />
+                                          <ComboBox fx:id="classComboBox" layoutX="278.0" layoutY="36.0" onAction="#onSubjectSelected" prefHeight="25.0" prefWidth="71.0" promptText="Choose..." />
+                                          <ComboBox fx:id="semesterComboBox" layoutX="435.0" layoutY="36.0" onAction="#onSubjectSelected" prefHeight="25.0" prefWidth="105.0" promptText="choose..." />
+                                          <Label layoutX="234.0" layoutY="38.0" text="Class :" />
+                                          <Label layoutX="373.0" layoutY="40.0" text="Semester :" />
+                                          <Button layoutX="561.0" layoutY="36.0" mnemonicParsing="false" prefHeight="25.0" prefWidth="47.0" styleClass="btn" stylesheets="@Mainform.css" text="OK" />
+                                       </children>
+                                       <styleClass>
+                                          <String fx:value="white-bg" />
+                                          <String fx:value="radius" />
+                                          <String fx:value="shadow" />
+                                       </styleClass>
+                                    </AnchorPane>
+                                 </right>
+                              </BorderPane>
+                           </children>
+                        </AnchorPane>
+                        <AnchorPane fx:id="SettingTeacher" layoutX="9.0" layoutY="30.0" prefHeight="603.0" prefWidth="1036.0">
+                           <children>
+                              <AnchorPane layoutX="-19.0" layoutY="-14.0" prefHeight="49.0" prefWidth="1082.0" styleClass="main-bg" stylesheets="@Mainform.css" />
+                              <BorderPane layoutY="35.0" prefHeight="570.0" prefWidth="1032.0">
+                                 <left>
+                                    <AnchorPane prefHeight="570.0" prefWidth="299.0" stylesheets="@Mainform.css" BorderPane.alignment="CENTER">
+                                       <styleClass>
+                                          <String fx:value="white-bg" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="radius" />
+                                       </styleClass>
+                                       <children>
+                                          <Text cache="true" fontSmoothingType="LCD" layoutX="32.0" layoutY="50.0" lineSpacing="4.0" mouseTransparent="true" pickOnBounds="true" stroke="BLACK" strokeLineCap="BUTT" strokeLineJoin="BEVEL" strokeType="OUTSIDE" strokeWidth="0.0" text="CHANGE MY PASSWORD" textAlignment="CENTER" underline="true" wrappingWidth="204.13665008544922">
+                                             <font>
+                                                <Font name="Bookman Old Style" size="15.0" />
+                                             </font>
+                                             <effect>
+                                                <Glow />
+                                             </effect>
+                                          </Text>
+                                          <Button fx:id="ChangePassword" layoutX="7.0" layoutY="368.0" mnemonicParsing="false" onAction="#changeTeacherPassword" prefHeight="35.0" prefWidth="287.0" styleClass="btn" stylesheets="@Mainform.css" text="Change Password" />
+                                          <FontAwesomeIcon fill="WHITE" glyphName="UNLOCK" layoutX="38.0" layoutY="390.0" size="1.5em" />
+                                          <TextField fx:id="currentPassword" layoutX="32.0" layoutY="111.0" prefHeight="25.0" prefWidth="229.0" promptText="Current Password" />
+                                          <TextField fx:id="newPassword" layoutX="32.0" layoutY="167.0" prefHeight="25.0" prefWidth="229.0" promptText="New Password" />
+                                          <TextField fx:id="confirmPassword" layoutX="32.0" layoutY="224.0" prefHeight="25.0" prefWidth="229.0" promptText="Confirm Password" />
+                                       </children>
+                                    </AnchorPane>
+                                 </left>
+                                 <right>
+                                    <AnchorPane prefHeight="570.0" prefWidth="711.0" stylesheets="@Mainform.css" BorderPane.alignment="CENTER">
+                                       <effect>
+                                          <Lighting>
+                                             <bumpInput>
+                                                <Shadow height="174.78" radius="65.095" width="87.6" />
+                                             </bumpInput>
+                                             <light>
+                                                <Light.Distant />
+                                             </light>
+                                          </Lighting>
+                                       </effect>
+                                       <styleClass>
+                                          <String fx:value="white-bg" />
+                                          <String fx:value="shadow" />
+                                          <String fx:value="radius" />
+                                       </styleClass>
+                                       <children>
+                                          <TableView fx:id="tableRequetes" layoutX="121.0" layoutY="74.0" prefHeight="335.0" prefWidth="629.0" AnchorPane.bottomAnchor="235.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+                                            <columns>
+                                              <TableColumn fx:id="colStudentId" prefWidth="139.33333837985992" text="Student_ID" />
+                                              <TableColumn fx:id="colCourses" prefWidth="154.66664123535156" text="Course" />
+                                                <TableColumn fx:id="colMessage" prefWidth="223.33328247070312" text="Message" />
+                                                <TableColumn fx:id="colDate" prefWidth="108.66656494140625" text="Date  " />
+                                                <TableColumn fx:id="colStatus" prefWidth="79.33319091796875" text="Status" />
+                                            </columns>
+                                          </TableView>
+                                          <Button fx:id="btnRequetes" layoutX="235.0" layoutY="475.0" mnemonicParsing="false" onAction="#loadRequetes" prefHeight="25.0" prefWidth="87.0" styleClass="btn" stylesheets="@Mainform.css" text="Load" textFill="WHITE" />
+                                          <AnchorPane layoutX="405.0" layoutY="350.0" prefHeight="200.0" prefWidth="200.0" stylesheets="@Mainform.css">
+                                             <styleClass>
+                                                <String fx:value="white-bg" />
+                                                <String fx:value="shadow" />
+                                                <String fx:value="radius" />
+                                             </styleClass>
+                                             <children>
+                                                <ImageView fx:id="imageJustificatif" fitHeight="150.0" fitWidth="192.0" layoutY="14.0" pickOnBounds="true" preserveRatio="true" />
+                                             </children>
+                                          </AnchorPane>
+                                          <Button fx:id="btnAccepter" layoutX="242.0" layoutY="357.0" mnemonicParsing="false" onAction="#accepterRequete" prefHeight="25.0" prefWidth="87.0" styleClass="btn" stylesheets="@Mainform.css" text="Accept" textFill="WHITE" />
+                                          <Button fx:id="btnRefuser" layoutX="235.0" layoutY="414.0" mnemonicParsing="false" onAction="#refuserRequete" prefHeight="25.0" prefWidth="87.0" styleClass="btn" stylesheets="@Mainform.css" text="Refuse" textFill="WHITE" />
+                                       </children>
+                                    </AnchorPane>
+                                 </right>
+                              </BorderPane>
+                           </children>
+                        </AnchorPane>
+                     </children>
+                  </AnchorPane>
+               </center>
+            </BorderPane>
+         </children>
+      </AnchorPane>
+   </children>
+</StackPane>

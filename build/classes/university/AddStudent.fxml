@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import de.jensd.fx.glyphs.fontawesome.FontAwesomeIcon?>
+<?import java.lang.String?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.DatePicker?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+
+<AnchorPane id="AnchorPane" prefHeight="450.0" prefWidth="650.0" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/23.0.1" fx:controller="university.AddStudentController">
+   <children>
+      <AnchorPane layoutX="141.0" layoutY="65.0" prefHeight="450.0" prefWidth="650.0" AnchorPane.bottomAnchor="0.0" AnchorPane.leftAnchor="0.0" AnchorPane.rightAnchor="0.0" AnchorPane.topAnchor="0.0">
+         <children>
+            <AnchorPane fx:id="main_form" layoutX="13.0" layoutY="7.0" prefHeight="419.0" prefWidth="623.0" stylesheets="@Mainform.css">
+               <styleClass>
+                  <String fx:value="white-bg" />
+                  <String fx:value="radius" />
+                  <String fx:value="shadow" />
+               </styleClass>
+               <children>
+                  <Label layoutX="22.0" layoutY="21.0" prefHeight="27.0" prefWidth="182.0" text="Student Information">
+                     <font>
+                        <Font size="18.0" />
+                     </font>
+                  </Label>
+                  <Label layoutX="69.0" layoutY="65.0" text="Student Matricule :" />
+                  <TextField fx:id="Student_Mat" layoutX="180.0" layoutY="61.0" prefHeight="25.0" prefWidth="150.0" />
+                  <Label layoutX="108.0" layoutY="109.0" text="Fuul Name :" />
+                  <TextField fx:id="Student_name" layoutX="182.0" layoutY="105.0" prefHeight="25.0" prefWidth="150.0" />
+                  <Label layoutX="142.0" layoutY="194.0" text="Year :" />
+                  <Label layoutX="423.0" layoutY="239.0" text="Pay :" />
+                  <TextField fx:id="Student_pay" layoutX="463.0" layoutY="235.0" prefHeight="25.0" prefWidth="150.0" />
+                  <ComboBox fx:id="Student_year" layoutX="184.0" layoutY="190.0" prefWidth="150.0" promptText="Choose.." />
+                  <Label layoutX="125.0" layoutY="239.0" text="Course :" />
+                  <ComboBox fx:id="Student_course" layoutX="185.0" layoutY="235.0" prefWidth="150.0" promptText="Choose.." />
+                  <Label layoutX="123.0" layoutY="281.0" text="Section :" />
+                  <ComboBox fx:id="Student_section" layoutX="188.0" layoutY="277.0" prefWidth="150.0" promptText="Choose.." />
+                  <Label layoutX="359.0" layoutY="281.0" text="Payment Status :" />
+                  <ComboBox fx:id="Student_payStatus" layoutX="463.0" layoutY="277.0" prefWidth="150.0" promptText="Choose.." />
+                  <AnchorPane layoutX="506.0" layoutY="11.0" prefHeight="120.0" prefWidth="107.0" stylesheets="@Mainform.css">
+                     <styleClass>
+                        <String fx:value="white-bg" />
+                        <String fx:value="radius" />
+                        <String fx:value="shadow" />
+                     </styleClass>
+                     <children>
+                        <ImageView fx:id="Student_image" fitHeight="126.0" fitWidth="107.0" layoutY="-6.0" pickOnBounds="true" preserveRatio="true" />
+                     </children>
+                  </AnchorPane>
+                  <Button fx:id="Student_importbtn" layoutX="509.0" layoutY="131.0" mnemonicParsing="false" onAction="#importBtn" prefHeight="25.0" prefWidth="101.0" styleClass="btn" stylesheets="@Mainform.css" text="Import" />
+                  <Button fx:id="Student_addbtn" layoutX="166.0" layoutY="391.0" mnemonicParsing="false" onAction="#addBtn" prefHeight="42.0" prefWidth="81.0" styleClass="btn" stylesheets="@Mainform.css" text="Add" />
+                  <FontAwesomeIcon fill="WHITE" glyphName="PLUS" layoutX="147.0" layoutY="371.0" />
+                  <Button fx:id="Student_updatebtn" layoutX="257.0" layoutY="391.0" mnemonicParsing="false" prefHeight="42.0" prefWidth="81.0" styleClass="btn" stylesheets="@Mainform.css" text="Update" />
+                  <FontAwesomeIcon fill="WHITE" glyphName="EDIT" layoutX="238.0" layoutY="371.0" wrappingWidth="9.428571701049805" />
+                  <FontAwesomeIcon glyphName="USER" layoutX="387.0" layoutY="431.0" opacity="0.2" size="20em" wrappingWidth="188.57142639160156" />
+                  <Label layoutX="416.0" layoutY="320.0" text="Status :" />
+                  <ComboBox fx:id="Student_status" layoutX="463.0" layoutY="316.0" prefWidth="150.0" promptText="Choose.." />
+                  <Label layoutX="107.0" layoutY="147.0" text="Birth Date :" />
+                  <DatePicker fx:id="Student_birthDate" layoutX="174.0" layoutY="143.0" prefHeight="25.0" prefWidth="159.0" />
+                  <Label layoutX="123.0" layoutY="320.0" text="Price:" />
+                  <Label layoutX="174.0" layoutY="320.0" prefWidth="107.0" text="€" />
+               </children>
+            </AnchorPane>
+         </children>
+      </AnchorPane>
+   </children>
+</AnchorPane>

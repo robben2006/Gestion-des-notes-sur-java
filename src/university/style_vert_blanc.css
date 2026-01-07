@@ -1,0 +1,8 @@
+/* style_vert_blanc.css */
+.root {
+    -fx-background-color: white;
+}
+.button {
+    -fx-background-color: #4CAF50; /* vert */
+    -fx-text-fill: white;
+}

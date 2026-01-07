@@ -1,0 +1,10 @@
+/* style.css */
+.button-default {
+    -fx-background-color: #3498db;
+    -fx-text-fill: white;
+}
+
+.button-active {
+    -fx-background-color: #ffff;
+    -fx-text-fill: white;
+}

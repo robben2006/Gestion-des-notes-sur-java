@@ -1,0 +1,23 @@
+/*
+To change this license header, choose License Headers in Project Properties.
+To change this template file, choose Tools | Templates
+and open the template in the editor.
+*/
+/* 
+    Created on : 25 mai 2025, 09:35:16
+    Author     : user
+*/
+
+.btn {
+    -fx-background-color: linear-gradient(to bottom right, #00c6ff, #0072ff);
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-background-radius: 10;
+}
+
+.textfield {
+    -fx-background-color: transparent;
+    -fx-border-color: gray;
+    -fx-border-width: 1;
+    -fx-text-fill: black;
+}
